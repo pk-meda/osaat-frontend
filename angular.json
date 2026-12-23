@@ -66,8 +66,7 @@
             },
             "ci": {
               "progress": false
-            }
-          },
+            },
           "render": {
   "budgets": [
     {
@@ -88,7 +87,8 @@
     }
   ],
   "outputHashing": "all"
-},
+}
+          },
           "defaultConfiguration": "production"
         },
         "serve": {
