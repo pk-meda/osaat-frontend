@@ -68,6 +68,27 @@
               "progress": false
             }
           },
+          "render": {
+  "budgets": [
+    {
+      "type": "initial",
+      "maximumWarning": "2mb",
+      "maximumError": "5mb"
+    },
+    {
+      "type": "anyComponentStyle",
+      "maximumWarning": "2kb",
+      "maximumError": "8mb"
+    }
+  ],
+  "fileReplacements": [
+    {
+      "replace": "src/environments/environment.ts",
+      "with": "src/environments/environment.render.ts"
+    }
+  ],
+  "outputHashing": "all"
+},
           "defaultConfiguration": "production"
         },
         "serve": {
